@@ -1,4 +1,4 @@
-Evaluator
-Configurator
-DataBase
-Glossary
+[[Evaluator]]
+[[Configurator]]
+[[DataBase]]
+[[Glossary]]
